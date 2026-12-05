@@ -6,24 +6,24 @@
       "zuletzt": "2026-11-15"
     },
     "IAUX-WS": {
-      "fails": 6,
+      "fails": 7,
       "zuerst": "2026-11-07",
-      "zuletzt": "2026-11-28"
+      "zuletzt": "2026-12-05"
     },
     "INFQ-WS": {
-      "fails": 6,
+      "fails": 7,
       "zuerst": "2026-11-07",
-      "zuletzt": "2026-11-28"
+      "zuletzt": "2026-12-05"
     },
     "NE-WS": {
-      "fails": 2,
+      "fails": 3,
       "zuerst": "2026-11-21",
-      "zuletzt": "2026-11-28"
+      "zuletzt": "2026-12-05"
     },
     "OXY-WS": {
-      "fails": 6,
+      "fails": 7,
       "zuerst": "2026-11-07",
-      "zuletzt": "2026-11-28"
+      "zuletzt": "2026-12-05"
     },
     "QRVO": {
       "fails": 1,
@@ -31,9 +31,9 @@
       "zuletzt": "2026-10-10"
     },
     "SKYD-WS": {
-      "fails": 1,
+      "fails": 2,
       "zuerst": "2026-11-28",
-      "zuletzt": "2026-11-28"
+      "zuletzt": "2026-12-05"
     },
     "VAL-WS": {
       "fails": 6,
@@ -41,5 +41,5 @@
       "zuletzt": "2026-11-28"
     }
   },
-  "updated": "2026-11-28"
+  "updated": "2026-12-05"
 }

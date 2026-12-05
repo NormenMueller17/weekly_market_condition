@@ -1,6 +1,6 @@
 {
 "AAPL": {
-"checked": "2026-11-28",
+"checked": "2026-12-05",
 "hit": null
 },
 "AII": {
@@ -8,19 +8,31 @@
 "hit": null
 },
 "AMPL": {
-"checked": "2026-11-28",
+"checked": "2026-12-05",
 "hit": null
 },
 "ANF": {
 "checked": "2026-11-28",
 "hit": null
 },
+"ARGX": {
+"checked": "2026-12-05",
+"hit": null
+},
 "ASND": {
-"checked": "2026-11-28",
+"checked": "2026-12-05",
+"hit": null
+},
+"ATEN": {
+"checked": "2026-12-05",
+"hit": null
+},
+"ATRC": {
+"checked": "2026-12-05",
 "hit": null
 },
 "AVNS": {
-"checked": "2026-11-28",
+"checked": "2026-12-05",
 "hit": null
 },
 "BBY": {
@@ -35,8 +47,24 @@
 "checked": "2026-11-21",
 "hit": "SC 13E3, 2026-11-20"
 },
+"BOX": {
+"checked": "2026-12-05",
+"hit": null
+},
+"BTSGU": {
+"checked": "2026-12-05",
+"hit": null
+},
+"CALY": {
+"checked": "2026-12-05",
+"hit": null
+},
 "CBLL": {
 "checked": "2026-10-17",
+"hit": null
+},
+"CDNA": {
+"checked": "2026-12-05",
 "hit": null
 },
 "CON": {
@@ -67,12 +95,16 @@
 "checked": "2026-11-28",
 "hit": null
 },
+"DOCU": {
+"checked": "2026-12-05",
+"hit": null
+},
 "ECO": {
 "checked": "2026-10-31",
 "hit": null
 },
 "EL": {
-"checked": "2026-11-28",
+"checked": "2026-12-05",
 "hit": null
 },
 "ELF": {
@@ -95,12 +127,20 @@
 "checked": "2026-10-31",
 "hit": null
 },
+"FLYW": {
+"checked": "2026-12-05",
+"hit": null
+},
 "FRAF": {
-"checked": "2026-11-28",
+"checked": "2026-12-05",
 "hit": null
 },
 "FRSH": {
 "checked": "2026-10-24",
+"hit": null
+},
+"GEN": {
+"checked": "2026-12-05",
 "hit": null
 },
 "GGB": {
@@ -112,15 +152,23 @@
 "hit": null
 },
 "GME": {
-"checked": "2026-11-28",
+"checked": "2026-12-05",
+"hit": null
+},
+"GRDN": {
+"checked": "2026-12-05",
 "hit": null
 },
 "GWW": {
-"checked": "2026-11-28",
+"checked": "2026-12-05",
 "hit": null
 },
 "HAE": {
 "checked": "2026-11-07",
+"hit": null
+},
+"HLF": {
+"checked": "2026-12-05",
 "hit": null
 },
 "HPK": {
@@ -128,7 +176,7 @@
 "hit": null
 },
 "IBEX": {
-"checked": "2026-11-28",
+"checked": "2026-12-05",
 "hit": null
 },
 "IMOS": {
@@ -139,6 +187,18 @@
 "checked": "2026-11-28",
 "hit": "8-K (Item 1.01, Fusionsstichwort), 2026-11-24"
 },
+"IRWD": {
+"checked": "2026-12-05",
+"hit": null
+},
+"LNG": {
+"checked": "2026-12-05",
+"hit": null
+},
+"MRNA": {
+"checked": "2026-12-05",
+"hit": null
+},
 "MRVL": {
 "checked": "2026-10-10",
 "hit": null
@@ -147,8 +207,24 @@
 "checked": "2026-10-17",
 "hit": null
 },
+"NATL": {
+"checked": "2026-12-05",
+"hit": "DEFM14A, 2026-05-27"
+},
 "NTRA": {
 "checked": "2026-10-31",
+"hit": null
+},
+"NTSK": {
+"checked": "2026-12-05",
+"hit": null
+},
+"OKTA": {
+"checked": "2026-12-05",
+"hit": null
+},
+"OSW": {
+"checked": "2026-12-05",
 "hit": null
 },
 "PBR": {
@@ -163,12 +239,40 @@
 "checked": "2026-10-10",
 "hit": null
 },
+"PTRN": {
+"checked": "2026-12-05",
+"hit": null
+},
 "QRVO": {
 "checked": "2026-10-06",
 "hit": "DEFM14A, 2025-12-23"
 },
+"REPL": {
+"checked": "2026-12-05",
+"hit": null
+},
+"RSVR": {
+"checked": "2026-12-05",
+"hit": null
+},
+"S": {
+"checked": "2026-12-05",
+"hit": null
+},
 "SBH": {
-"checked": "2026-11-28",
+"checked": "2026-12-05",
+"hit": null
+},
+"SGHT": {
+"checked": "2026-12-05",
+"hit": null
+},
+"SI": {
+"checked": "2026-12-05",
+"hit": null
+},
+"SN": {
+"checked": "2026-12-05",
 "hit": null
 },
 "SU": {
@@ -179,8 +283,16 @@
 "checked": "2026-10-24",
 "hit": null
 },
+"SWBI": {
+"checked": "2026-12-05",
+"hit": null
+},
+"SWIM": {
+"checked": "2026-12-05",
+"hit": null
+},
 "SWKS": {
-"checked": "2026-11-28",
+"checked": "2026-12-05",
 "hit": null
 },
 "TALO": {
@@ -195,12 +307,20 @@
 "checked": "2026-10-10",
 "hit": null
 },
+"VOR": {
+"checked": "2026-12-05",
+"hit": null
+},
 "VVV": {
 "checked": "2026-11-21",
 "hit": null
 },
 "WEYS": {
 "checked": "2026-11-14",
+"hit": null
+},
+"XHR": {
+"checked": "2026-12-05",
 "hit": null
 }
 }
