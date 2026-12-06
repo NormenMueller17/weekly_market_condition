@@ -13,6 +13,7 @@ import json
 import datetime
 import math
 from pathlib import Path
+from zoneinfo import ZoneInfo
 from typing import Optional
 
 import pandas as pd
@@ -139,6 +140,9 @@ def _trade_metrics(closed: list, open_: list) -> dict:
     }
 
 
+_NY = ZoneInfo("America/New_York")
+
+
 def _sitzungsdatum(ts) -> str:
     """Handelstag (YYYY-MM-DD), dessen Schlusskurs ein Punkt der Alpaca-Historie zeigt.
 
@@ -152,7 +156,12 @@ def _sitzungsdatum(ts) -> str:
     schneidet Do->Do statt Fr->Fr (Stand 2026-09-19: Mail +2,53 % gegen
     Heatmap -0,5 % fuer dieselbe Woche).
     """
-    d = datetime.datetime.utcfromtimestamp(int(ts)) - datetime.timedelta(days=1)
+    # Das Datum in New York ist der Handelstag: normale Punkte liegen um 20:00 ET
+    # des Handelstags (= 00/01:00 UTC des Folgetags), Halbtage (Fr nach Thanksgiving,
+    # 24.12.) um 17:00 ET am selben Tag. Ein pauschales "UTC minus 1 Tag" verschob
+    # solche Halbtage auf den Vortag (2026-11-27 -> 11-26) und liess den Freitag
+    # in der Wochenrendite-Heatmap ausfallen.
+    d = datetime.datetime.fromtimestamp(int(ts), datetime.timezone.utc).astimezone(_NY)
     return d.strftime("%Y-%m-%d")
 
 
@@ -362,9 +371,13 @@ def _apply_live_equity(em: dict, live_portfolio: Optional[dict],
         live_val = round(live_equity, 2)
         labels   = list(em.get("chart_labels") or [])
         heute    = today or datetime.date.today()
-        if heute.weekday() < 5 and heute.isoformat() > labels[-1]:
+        # Letzter Handelstag: heute, am Wochenende der Freitag. Alpaca liefert dessen
+        # Punkt erst nach dem Wochenendlauf (2026-12-05: Historie endete am Do) --
+        # dann ersetzte die Live-Equity den Donnerstag, statt den Freitag zu ergaenzen.
+        letzter = heute - datetime.timedelta(days=max(heute.weekday() - 4, 0))
+        if letzter.isoformat() > labels[-1]:
             values = values + [live_val]
-            labels = labels + [heute.isoformat()]
+            labels = labels + [letzter.isoformat()]
         else:
             values = values[:-1] + [live_val]
         em["chart_labels"] = labels
@@ -373,6 +386,11 @@ def _apply_live_equity(em: dict, live_portfolio: Optional[dict],
             em.get("chart_labels") or [], values
         )
     return em
+
+
+# Echte SPY-Tagesschluesse der letzten Abfrage; die Heatmap rechnet damit statt mit
+# der label-ausgerichteten Kurve (siehe _weekly_heatmap).
+_SPY_CLOSES = None
 
 
 def _fetch_spy_benchmark(labels: list, start_equity: float) -> list:
@@ -391,6 +409,9 @@ def _fetch_spy_benchmark(labels: list, start_equity: float) -> list:
             close_col = close_col.iloc[:, 0]
         spy_map = {k.strftime("%Y-%m-%d"): float(v)
                    for k, v in close_col.items()}
+        global _SPY_CLOSES
+        _SPY_CLOSES = pd.Series(list(spy_map.values()),
+                                index=pd.to_datetime(list(spy_map.keys())), dtype=float)
         base_price = None
         last_val = None
         result = []
@@ -440,7 +461,14 @@ def _weekly_heatmap(labels: list, eq_values: list, spy_values: list, weeks: int 
     rows = [{"label": "Depot", "series": port_ret}]
 
     if spy_values and any(v is not None for v in spy_values):
-        spy = pd.Series(spy_values, index=idx, dtype=float)
+        # Echte SPY-Schluesse bis zum letzten Depot-Label. Die label-ausgerichtete
+        # Kurve traegt an Feiertagen den Vortag fort und zieht so die Wochenkante
+        # auf einen veralteten Kurs (Thanksgiving 2026: 04.12. zeigte +3,1 % statt
+        # ~0 %, weil 25.11. -> 03.12. gerechnet wurde).
+        if _SPY_CLOSES is not None and len(_SPY_CLOSES):
+            spy = _SPY_CLOSES[_SPY_CLOSES.index <= idx[-1]]
+        else:
+            spy = pd.Series(spy_values, index=idx, dtype=float)
         spy_w = spy.resample("W-FRI").last().dropna()
         spy_ret = (spy_w.pct_change() * 100).dropna().reindex(dates)
         rows.append({"label": "S&P 500 (SPY)", "series": spy_ret})
