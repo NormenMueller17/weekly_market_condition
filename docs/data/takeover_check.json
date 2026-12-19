@@ -3,12 +3,24 @@
 "checked": "2026-12-05",
 "hit": null
 },
+"ABM": {
+"checked": "2026-12-19",
+"hit": null
+},
 "AII": {
 "checked": "2026-10-17",
 "hit": null
 },
+"AJG": {
+"checked": "2026-12-19",
+"hit": null
+},
+"ALKS": {
+"checked": "2026-12-19",
+"hit": null
+},
 "AMPL": {
-"checked": "2026-12-12",
+"checked": "2026-12-19",
 "hit": null
 },
 "ANF": {
@@ -20,7 +32,7 @@
 "hit": null
 },
 "ASND": {
-"checked": "2026-12-12",
+"checked": "2026-12-19",
 "hit": null
 },
 "ATEN": {
@@ -32,7 +44,15 @@
 "hit": null
 },
 "AVNS": {
-"checked": "2026-12-12",
+"checked": "2026-12-19",
+"hit": null
+},
+"BBIO": {
+"checked": "2026-12-19",
+"hit": null
+},
+"BBNX": {
+"checked": "2026-12-19",
 "hit": null
 },
 "BBY": {
@@ -64,11 +84,15 @@
 "hit": null
 },
 "CDNA": {
-"checked": "2026-12-05",
+"checked": "2026-12-19",
 "hit": null
 },
 "CON": {
 "checked": "2026-10-17",
+"hit": null
+},
+"CPAY": {
+"checked": "2026-12-19",
 "hit": null
 },
 "CRGY": {
@@ -104,7 +128,7 @@
 "hit": null
 },
 "EL": {
-"checked": "2026-12-12",
+"checked": "2026-12-19",
 "hit": null
 },
 "ELF": {
@@ -119,12 +143,16 @@
 "checked": "2026-11-21",
 "hit": null
 },
+"EXEL": {
+"checked": "2026-12-19",
+"hit": null
+},
 "FET": {
 "checked": "2026-10-31",
 "hit": null
 },
 "FIGS": {
-"checked": "2026-10-31",
+"checked": "2026-12-19",
 "hit": null
 },
 "FLYW": {
@@ -137,6 +165,10 @@
 },
 "FRSH": {
 "checked": "2026-10-24",
+"hit": null
+},
+"FWRG": {
+"checked": "2026-12-19",
 "hit": null
 },
 "GEN": {
@@ -160,7 +192,7 @@
 "hit": null
 },
 "GWW": {
-"checked": "2026-12-12",
+"checked": "2026-12-19",
 "hit": null
 },
 "HAE": {
@@ -176,7 +208,7 @@
 "hit": null
 },
 "IBEX": {
-"checked": "2026-12-12",
+"checked": "2026-12-19",
 "hit": null
 },
 "IMOS": {
@@ -193,6 +225,14 @@
 },
 "LNG": {
 "checked": "2026-12-05",
+"hit": null
+},
+"LSCC": {
+"checked": "2026-12-19",
+"hit": null
+},
+"MGNI": {
+"checked": "2026-12-19",
 "hit": null
 },
 "MOD": {
@@ -216,7 +256,7 @@
 "hit": "DEFM14A, 2026-05-27"
 },
 "NAVN": {
-"checked": "2026-12-12",
+"checked": "2026-12-19",
 "hit": null
 },
 "NTRA": {
@@ -259,12 +299,24 @@
 "checked": "2026-12-12",
 "hit": null
 },
+"RELY": {
+"checked": "2026-12-19",
+"hit": null
+},
 "REPL": {
 "checked": "2026-12-05",
 "hit": null
 },
+"RLAY": {
+"checked": "2026-12-19",
+"hit": null
+},
 "RSVR": {
 "checked": "2026-12-05",
+"hit": null
+},
+"RYTM": {
+"checked": "2026-12-19",
 "hit": null
 },
 "S": {
@@ -277,6 +329,10 @@
 },
 "SGHT": {
 "checked": "2026-12-05",
+"hit": null
+},
+"SHOP": {
+"checked": "2026-12-19",
 "hit": null
 },
 "SI": {
@@ -304,11 +360,15 @@
 "hit": null
 },
 "SWKS": {
-"checked": "2026-12-12",
+"checked": "2026-12-19",
 "hit": null
 },
 "TALO": {
 "checked": "2026-10-17",
+"hit": null
+},
+"TRUP": {
+"checked": "2026-12-19",
 "hit": null
 },
 "UGP": {
