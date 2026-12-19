@@ -31,7 +31,7 @@ es scheiterte.
 | Index 2x + Vola-Steuerung + Trendtor (Strategie 1) | nicht bestanden 5/7 | schlägt B&H bei der Rendite in allen 6 Datensätzen (S&P 1990+: 14,2 vs. 10,6 %), aber Sharpe-Plus nur 0,08 und Drawdown bei FTSE/Hang Seng schlechter. Mehrertrag = Hebel, Trendtor = Drawdown-Versicherung | `protokoll_indexkern.md` |
 | Rücksetzer-Kauf RSI(2) im Aufwärtstrend (Strategie 3) | nicht bestanden 6/7 | Vorteil real (≈ +0,1 % je Trade, t 3,0 ETFs / 5,8 Aktien), seit 2008 schwächer, aber kleiner als 0,20 % Kosten: Aktiendepot 2016+ 3,0 % vs. SPY 14,2 % | `protokoll_ruecksetzer.md` |
 | Nachkaufen in Gewinner (Pyramidisieren) | nicht bestanden 2/7 | +5/+10 % sagt nichts über den weiteren Verlauf; PF in allen Varianten gleich. Trend-Template-System selbst im Depot 1,3 % p. a. vs. SPY 14,6 % | `protokoll_nachkauf.md` |
-| Multi-Asset-Trend (Strategie 2) | nicht getestet | als Stabilisator, nicht als Renditemotor eingeordnet | – |
+| Multi-Asset-Trend, 8 ETFs inkl. Gold/Rohstoffe (Strategie 2) | nicht bestanden 2/7 | ETFs 2007–2026: 5,4 % vs. SPY 10,7 %, Sharpe 0,44 – schlechter als einfaches 60/40 (8,0 %, Sharpe 0,62). Nur in der Finanzkrise vorn. Langzeit 1970+ (ohne Gold): 9,6 vs. 10,7 %, DD −25 vs. −55 %. Trendfilter trägt kaum bei | `protokoll_multiasset_trend.md` |
 
 Früher verworfen (siehe Gedächtnis/Protokolle): 12-1-Momentum (auch CRSP, nach
 1994 verblasst), Sektor-Rotation (Walk-Forward ohne Vorteil), RS-Hoch vor Kurs,
@@ -78,6 +78,8 @@ ohne Wirkung.
   Rendite zu schlagen; Hebel 2x wäre akzeptabel gewesen, Strategie 1 wurde
   trotzdem **nicht** aufgesetzt. Das aktuelle Portfolio bleibt unverändert;
   der Vorschlag Kern (SPY) + Satellit (Live-System) wurde abgelehnt.
-- Offene Optionen für später: Strategie 2 testen; Strategie 1 als bewusste
+- Strategie 2 auf Wunsch des Nutzers nachgetestet (2026-12-19): nicht
+  bestanden, nicht weiterverfolgt.
+- Offene Optionen für später: Strategie 1 als bewusste
   Risikoentscheidung (kein Edge); Konto/Journal-Lücke abgleichen;
   überlebensfreie Daten kaufen, falls ein Einzeltitel-Ansatz je besteht.
