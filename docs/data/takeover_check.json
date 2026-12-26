@@ -20,7 +20,7 @@
 "hit": null
 },
 "AMPL": {
-"checked": "2026-12-19",
+"checked": "2026-12-26",
 "hit": null
 },
 "ANF": {
@@ -32,7 +32,7 @@
 "hit": null
 },
 "ASND": {
-"checked": "2026-12-19",
+"checked": "2026-12-26",
 "hit": null
 },
 "ATEN": {
@@ -44,7 +44,7 @@
 "hit": null
 },
 "AVNS": {
-"checked": "2026-12-19",
+"checked": "2026-12-26",
 "hit": null
 },
 "BBIO": {
@@ -78,6 +78,10 @@
 "CALY": {
 "checked": "2026-12-05",
 "hit": null
+},
+"CARS": {
+"checked": "2026-12-26",
+"hit": "8-K (Item 1.01, Fusionsstichwort), 2026-12-21"
 },
 "CBLL": {
 "checked": "2026-10-17",
@@ -128,7 +132,7 @@
 "hit": null
 },
 "EL": {
-"checked": "2026-12-19",
+"checked": "2026-12-26",
 "hit": null
 },
 "ELF": {
@@ -152,7 +156,7 @@
 "hit": null
 },
 "FIGS": {
-"checked": "2026-12-19",
+"checked": "2026-12-26",
 "hit": null
 },
 "FLYW": {
@@ -192,7 +196,7 @@
 "hit": null
 },
 "GWW": {
-"checked": "2026-12-19",
+"checked": "2026-12-26",
 "hit": null
 },
 "HAE": {
@@ -223,12 +227,16 @@
 "checked": "2026-12-05",
 "hit": null
 },
+"KODK": {
+"checked": "2026-12-26",
+"hit": null
+},
 "LNG": {
 "checked": "2026-12-05",
 "hit": null
 },
 "LSCC": {
-"checked": "2026-12-19",
+"checked": "2026-12-26",
 "hit": null
 },
 "MGNI": {
@@ -256,7 +264,7 @@
 "hit": "DEFM14A, 2026-05-27"
 },
 "NAVN": {
-"checked": "2026-12-19",
+"checked": "2026-12-26",
 "hit": null
 },
 "NTRA": {
@@ -360,7 +368,7 @@
 "hit": null
 },
 "SWKS": {
-"checked": "2026-12-19",
+"checked": "2026-12-26",
 "hit": null
 },
 "TALO": {
